@@ -121,6 +121,13 @@ Inscrivez-vous sur [https://console.x.ai](https://console.x.ai) pour obtenir une
     Signalez bugs & idées via les Issues.
 
 Pour tester localement, placez le code dans custom_components/grok_automation_suggester/ puis redémarrez Home Assistant.
+
+## 🌐 Plus de contenus
+
+Guides, tests produits et actualités Home Assistant sur ma vitrine : [Forum Domotique – vitrine de XAV59213](https://xav59213.github.io/forumdomotique/)
+
+Fiche de l'intégration sur la vitrine : [Grok Automation Suggester](https://xav59213.github.io/forumdomotique/sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/messages.html)
+
 🙏 Remerciements
 
     Basé sur le projet original ai_automation_suggester
